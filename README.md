@@ -1,6 +1,6 @@
 # SiliClip
 
-Never miss your best gaming moments. SiliClip quietly keeps the last few seconds of your screen, and one key saves them as a clip, even in full-screen games.
+SiliClip is a free game clipper for Mac. Turn on the Clipper and it quietly keeps the last moments of your screen, then press a hotkey to save a clip instantly, even in full-screen games. Trim it, crop it or make a vertical video for TikTok and Shorts, sort clips into sections, and share a link in one click. Shows what you're playing and clipping right on your Discord profile.
 
 For Macs with Apple silicon, macOS 14 or later.
 
