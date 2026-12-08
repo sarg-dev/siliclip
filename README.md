@@ -13,3 +13,7 @@ SiliClip updates itself after you install it.
 ## Help
 
 Open a ticket in the SiliClip Discord: https://discord.gg/PcqjBBMJUb
+
+## Legal
+
+[Privacy Policy](PRIVACY.md) · [Terms of Service](TERMS.md)
